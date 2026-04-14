@@ -2,7 +2,7 @@
 
 ## 스터디
 
-[1주차 OT 및 수준파악](https://github.com/Algorithm-Society/Study_1team_SH_with_Friends/wiki/1%EC%A3%BC%EC%B0%A8)
+[1주차 OT 및 수준파악](https://github.com/Algorithm-Society/Study_1team_SH_with_Friends/wiki/1%EC%A3%BC%EC%B0%A8-OT-%EB%B0%8F-%EC%88%98%EC%A4%80%ED%8C%8C%EC%95%85)
 
 
 ## 규칙
